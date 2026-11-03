@@ -13,7 +13,7 @@ A Rust consumer could not replace `openssl-sys` with this Kotlin artifact today 
 ### ast_distance deep analysis
 
 - Rust source scanned: 68 files from `tmp/openssl-sys/src`.
-- Kotlin target scanned: 6 files from `src/commonMain/kotlin/io/github/kotlinmania/opensslsys`.
+- Kotlin target scanned: 6 files from `src/common/commonMain/kotlin/io/github/kotlinmania/opensslsys`.
 - Matched files: 5.
 - Missing Rust source files in Kotlin target: 63.
 - Exact provenance headers after cleanup: 5/5 matched; fallback provenance: 0/5.
@@ -44,11 +44,11 @@ Function names that convention-normalize are still not ABI-compatible: 0/1538 ma
 
 The current meaningful source surface is:
 
-- `src/commonMain/kotlin/io/github/kotlinmania/opensslsys/Aes.kt`: four AES constants.
-- `src/commonMain/kotlin/io/github/kotlinmania/opensslsys/Asn1.kt`: ASN.1/MBSTRING constants.
-- `src/commonMain/kotlin/io/github/kotlinmania/opensslsys/CoreDispatch.kt`: five OpenSSL 3 key-management constants.
-- `src/commonMain/kotlin/io/github/kotlinmania/opensslsys/Srtp.kt`: eight SRTP constants.
-- `src/commonMain/kotlin/io/github/kotlinmania/opensslsys/Sha.kt`: `SHA_LBLOCK`, `ShaLong`, `ShaLong64`, and Kotlin digest helpers.
+- `src/common/commonMain/kotlin/io/github/kotlinmania/opensslsys/Aes.kt`: four AES constants.
+- `src/common/commonMain/kotlin/io/github/kotlinmania/opensslsys/Asn1.kt`: ASN.1/MBSTRING constants.
+- `src/common/commonMain/kotlin/io/github/kotlinmania/opensslsys/CoreDispatch.kt`: five OpenSSL 3 key-management constants.
+- `src/common/commonMain/kotlin/io/github/kotlinmania/opensslsys/Srtp.kt`: eight SRTP constants.
+- `src/common/commonMain/kotlin/io/github/kotlinmania/opensslsys/Sha.kt`: `SHA_LBLOCK`, `ShaLong`, `ShaLong64`, and Kotlin digest helpers.
 
 That surface is useful, but it is not the `openssl-sys` ABI surface.
 
